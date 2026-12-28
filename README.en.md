@@ -6,6 +6,7 @@ This repository contains preparation notes, runtime call relationships, and hand
 
 - `自编安卓代理应用-助手交接清单.txt`: The complete handoff version for an assistant, covering architecture, server preparation, node screening, app calls, rule mode, fail-closed account protection, updates, releases, and acceptance checks.
 - `自编安卓代理应用-准备与调用清单.txt`: A concise version for quickly reviewing what needs to be prepared and what is actually called at runtime.
+- `自编安卓代理应用-创建应用与空壳版.txt`: How to create the app from scratch, including project layout, modules, manifest, core integration, build and signing, device acceptance checks, an empty-shell variant activated by a dedicated access key, and additional drawbacks.
 
 ## How to Use
 
